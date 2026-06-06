@@ -229,8 +229,8 @@ av3_so/
 
 ```bash
 # Clonar o repositório
-git clone <URL_DO_REPOSITORIO>
-cd av3_so
+git clone https://github.com/IIGabriel/file_simulator
+cd file_simulator
 
 # Compilar
 make compile
@@ -363,3 +363,5 @@ O simulador demonstra na prática:
 ---
 
 *Projeto desenvolvido para a disciplina de Sistemas Operacionais — AV3.*
+
+GITHUB: https://github.com/IIGabriel/file_simulator
